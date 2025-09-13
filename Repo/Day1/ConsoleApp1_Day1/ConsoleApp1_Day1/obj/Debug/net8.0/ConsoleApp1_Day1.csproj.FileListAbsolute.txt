@@ -1,0 +1,14 @@
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\bin\Debug\net8.0\ConsoleApp1_Day1.exe
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\bin\Debug\net8.0\ConsoleApp1_Day1.deps.json
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\bin\Debug\net8.0\ConsoleApp1_Day1.runtimeconfig.json
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\bin\Debug\net8.0\ConsoleApp1_Day1.dll
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\bin\Debug\net8.0\ConsoleApp1_Day1.pdb
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.GeneratedMSBuildEditorConfig.editorconfig
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.AssemblyInfoInputs.cache
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.AssemblyInfo.cs
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.csproj.CoreCompileInputs.cache
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.dll
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\refint\ConsoleApp1_Day1.dll
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.pdb
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ConsoleApp1_Day1.genruntimeconfig.cache
+M:\ITI React Course\.Net\Repo\Day1\ConsoleApp1_Day1\ConsoleApp1_Day1\obj\Debug\net8.0\ref\ConsoleApp1_Day1.dll
